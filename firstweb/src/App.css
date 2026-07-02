@@ -1,0 +1,14 @@
+
+.row{
+  width: 1120px;
+  margin: auto;
+  display: flex;
+flex-wrap: wrap;
+
+}
+.cardItem{
+  flex-basis: 23%;
+  margin: 12;
+  height: 100px;
+  background-color: rgb(137, 180, 182);
+}
